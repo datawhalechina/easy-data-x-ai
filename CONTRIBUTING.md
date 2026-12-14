@@ -17,7 +17,7 @@
 | **排版修复** | 代码块格式、列表缩进、图片说明 | 否 |
 | **事实性勘误** | 技术描述有误（请附参考链接） | 否 |
 | **完善已有章节** | 对 P / D / X 已有内容提出修正或补充 | 建议（先说明范围） |
-| **完善产业应用篇** | 认领 `docs/industry/` 下的 I1–I8 共建任务（见第四节列表 D） | **是**（在对应 Issue 留言认领） |
+| **完善产业应用篇** | 为 `docs/industry/` 下的 I1–I8 补充案例、实验或验收方法 | **是**（先在 Issue 中说明补充范围） |
 | **新增扩展章节** | 在 `docs/extra/` 下提出新的扩展方向 | **是**（先开 Issue 对齐方向） |
 | **工程 / 基建改进** | CI、依赖、示例代码 bug（见第四节列表 C） | 否 |
 | **问题反馈 / 讨论** | 知识点不清楚、想提建议 | 通过 Issue |
@@ -53,7 +53,7 @@ docs/
 ├── base_knowledge/   # 公共基础篇 F0–F2
 ├── pm/               # 道篇 P1–P5（产品 / 心法）
 ├── dev/              # 术篇 D1–D5（开发 / 功法）
-├── industry/         # 产业应用篇 I1–I8（当前开放共建）
+├── industry/         # 产业应用篇 I1–I8
 └── extra/            # 扩展篇 X1–X6（新的扩展方向先开 Issue）
 ```
 
@@ -94,7 +94,7 @@ chore: <工程/基建说明>            # CI、依赖、脚本
 
 ## 四、共建任务列表（认领制）
 
-> 已完成的任务保留在列表 A–C 中作为历史记录；当前可认领的新任务见列表 D。你可以在感兴趣的 Issue 下留言认领，完成后提 PR。
+> 列表 A–D 保留已完成的共建记录。请在[开放的 Issue](https://github.com/datawhalechina/easy-data-x-ai/issues) 中查找共建任务，确认无人认领后再留言认领。
 > 课程中涉及 LangChain 相关内容，也欢迎 LangChain 社区的同学一起参与。
 > **完成一条任务即可提交一个 PR。**
 
@@ -157,27 +157,27 @@ chore: <工程/基建说明>            # CI、依赖、脚本
 | [#12](https://github.com/datawhalechina/easy-data-x-ai/issues/12) | VitePress 依赖为 alpha 且用 `^` 范围，锁定版本提升构建可复现性 | L2 | ✅ 已完成 |
 | [#13](https://github.com/datawhalechina/easy-data-x-ai/issues/13) | 补充 PR/Push 的 CI 校验工作流（docs build / Python 示例语法检查等） | L2 | ✅ 已完成 |
 
-### 列表 D：产业应用篇共建（Industry Practice I1–I8）
+### 列表 D：已完成 · 产业应用篇共建（Industry Practice I1–I8）
 
-> I1–I8 当前均为开放共建任务。认领后请在 `docs/industry/` 对应页面中补充学习材料、可选实验和验收方式；优先讲清通用能力、工程边界与可复现结果。
+> I1–I8 的共建任务均已完成。欢迎继续为这些章节补充学习材料、可选实验和验收方法，讲清通用能力、工程边界与可复现结果。
 
 | # | 章节 | 共建重点 | 难度 | 状态 |
 | --- | --- | --- | --- | --- |
-| [#90](https://github.com/datawhalechina/easy-data-x-ai/issues/90) | **I1：AI 原生数据库基础** | 补齐核心概念、数据类型、部署模式与能力边界 | L2 | 🟡 待认领 |
-| [#91](https://github.com/datawhalechina/easy-data-x-ai/issues/91) | **I2：向量数据库与 RAG** | 设计向量、全文、标量过滤的对比实验与评测 | L3 | 🟡 待认领 |
-| [#92](https://github.com/datawhalechina/easy-data-x-ai/issues/92) | **I3：SQL × AI —— AI Functions 的设计与执行** | 验证模型函数、批处理、失败处理与成本控制 | L3 | 🟡 待认领 |
-| [#93](https://github.com/datawhalechina/easy-data-x-ai/issues/93) | **I4：File SQL for AI Agent** | 补充文件建模、查询、权限、引用与变更追踪实验 | L3 | 🟡 待认领 |
-| [#94](https://github.com/datawhalechina/easy-data-x-ai/issues/94) | **I5：AI 列 —— 模型驱动派生数据的自动维护** | 验证回填、更新、重试、幂等性与可追溯性 | L3 | 🟡 待认领 |
-| [#95](https://github.com/datawhalechina/easy-data-x-ai/issues/95) | **I6：上下文工程概述** | 讲清来源、记忆、任务状态、上下文预算与引用的完整链路 | L2 | 🟡 待认领 |
-| [#96](https://github.com/datawhalechina/easy-data-x-ai/issues/96) | **I7：PowerContext 的设计与实现** | 以上下文管理系统为案例，分析数据关系、接口边界与存储契约 | L3 | 🟡 待认领 |
-| [#97](https://github.com/datawhalechina/easy-data-x-ai/issues/97) | **I8：案例场景和测评构建** | 构建任务、数据集、运行链路、测评指标与可复现证据 | L3 | 🟡 待认领 |
+| [#90](https://github.com/datawhalechina/easy-data-x-ai/issues/90) | **I1：AI 原生数据库基础** | 补齐核心概念、数据类型、部署模式与能力边界 | L2 | ✅ 已完成 |
+| [#91](https://github.com/datawhalechina/easy-data-x-ai/issues/91) | **I2：向量数据库与 RAG** | 设计向量、全文、标量过滤的对比实验与评测 | L3 | ✅ 已完成 |
+| [#92](https://github.com/datawhalechina/easy-data-x-ai/issues/92) | **I3：SQL × AI —— AI Functions 的设计与执行** | 验证模型函数、批处理、失败处理与成本控制 | L3 | ✅ 已完成 |
+| [#93](https://github.com/datawhalechina/easy-data-x-ai/issues/93) | **I4：File SQL for AI Agent** | 补充文件建模、查询、权限、引用与变更追踪实验 | L3 | ✅ 已完成 |
+| [#94](https://github.com/datawhalechina/easy-data-x-ai/issues/94) | **I5：AI 列 —— 模型驱动派生数据的自动维护** | 验证回填、更新、重试、幂等性与可追溯性 | L3 | ✅ 已完成 |
+| [#95](https://github.com/datawhalechina/easy-data-x-ai/issues/95) | **I6：上下文工程概述** | 讲清来源、记忆、任务状态、上下文预算与引用的完整链路 | L2 | ✅ 已完成 |
+| [#96](https://github.com/datawhalechina/easy-data-x-ai/issues/96) | **I7：PowerContext 的设计与实现** | 以上下文管理系统为案例，分析数据关系、接口边界与存储契约 | L3 | ✅ 已完成 |
+| [#97](https://github.com/datawhalechina/easy-data-x-ai/issues/97) | **I8：案例场景和测评构建** | 构建任务、数据集、运行链路、测评指标与可复现证据 | L3 | ✅ 已完成 |
 
 ---
 
 ## 五、参与方式总览
 
 1. **提 Issue 参与讨论**：先开 Issue 说明你的建议、需求或共建思路（在 [New Issue](https://github.com/datawhalechina/easy-data-x-ai/issues/new/choose) 页选择对应的 Issue 模板）。
-2. **认领产业应用篇**：在列表 D 对应 Issue 下留言认领，完善 `docs/industry/` 中的课程页，完成后提 PR。
+2. **完善产业应用篇**：先查找相关 Issue。若没有对应讨论，请用[建议模板](https://github.com/datawhalechina/easy-data-x-ai/issues/new?template=03-content-suggestion.yml)说明章节和补充计划，再修改 `docs/industry/` 中的课程页并提 PR。
 3. **完善已有内容**：对 P / D / X 已有章节提出勘误或增量改进，在 PR 中说明问题和验证方式。
 4. **贡献新扩展篇**：先开 Issue 对齐大纲，确认与 X1–X6 不重复后，再在 `docs/extra/` 下创建新章节。
 
