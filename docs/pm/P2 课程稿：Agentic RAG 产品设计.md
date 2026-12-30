@@ -620,11 +620,11 @@ RAGAS 有四类核心评估指标，正好可以和上面的 RAG 流程一一对
 如果你对本期提到的概念想做进一步了解，以下是一些推荐资源：
 
 + **向量数据库**：[浅入了解向量数据库](https://mp.weixin.qq.com/s/T0ucn6UBCL0GExhwuX0S2A)，解释了向量数据库的基本原理，以及一些常见的基础概念。
-+ **混合搜索**：[**浅入了解混合搜索**](https://mp.weixin.qq.com/s/raBPlHxsVbTTIDUJ5pixLw)**，解释了混合搜索的概念，以及执行流程。**
-+ **seekdb：**[**seekdb 官网**](https://www.seekdb.ai/zh-CN)**，seekdb 的官方文档。**
++ **混合搜索**：[浅入了解混合搜索](https://mp.weixin.qq.com/s/raBPlHxsVbTTIDUJ5pixLw)，解释了混合搜索的概念，以及执行流程。
++ **seekdb**：[seekdb 官网](https://www.seekdb.ai/zh-CN)，seekdb 的官方文档。
 + **RAG**：[Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)，RAG 的原始论文，清晰解释了“检索 + 生成”的基本思路。
 + **RAG 学习**：
-    - **从零开始学习 RAG**：[https://www.bilibili.com/video/BV1dm41127](https://www.bilibili.com/video/BV1dm41127)，LangChain 社区大使张海立老师的 RAG 视频内容。
+    - **从零开始学习 RAG**，LangChain 社区大使张海立老师的 RAG 视频内容。
     - **RAG From Scratch**：[langchain-ai/rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch?tab=readme-ov-file)，用 notebook 和流程图把 RAG 的各个模块拆得很细。
 + **Ragas 指标**：[Ragas 指标](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/)，Ragas 指标的官方文档。
 > **下一期预告**：P3 · Agent 记忆系统设计——为什么大多数 AI 助手“没有记忆”？给 Agent 加记忆，难的不是“存”，而是“该忘什么”。这又是一个看似技术问题、实则产品决策的领域。
